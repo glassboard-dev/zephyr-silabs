@@ -1,0 +1,5 @@
+# Copyright (c) 2023 Antmicro
+# SPDX-License-Identifier: Apache-2.0
+
+config BOARD_SIWX917_RB4343A
+	select SOC_SIWG917Y111MGNBA

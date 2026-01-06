@@ -23,6 +23,8 @@ manifest:
       url-base: https://github.com/zephyrproject-rtos
     - name: babblesim
       url-base: https://github.com/BabbleSim
+    - name: gb-fork
+      url-base: https://github.com/glassboard-dev
 
   group-filter: [-babblesim, -optional]
 
@@ -240,7 +242,8 @@ manifest:
       groups:
         - hal
     - name: hal_silabs
-      revision: 5d75cba8a1b0e9a747ae387d9ffbb1bf7cd8c529
+      remote: gb-fork
+      revision: add-siwx917y-support
       path: modules/hal/silabs
       groups:
         - hal

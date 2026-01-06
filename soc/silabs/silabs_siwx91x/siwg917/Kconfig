@@ -4,3 +4,7 @@
 
 config SOC_SERIES_SIWG917
 	select SOC_EARLY_INIT_HOOK
+
+config SIWG917_MODULE
+	bool
+	default n

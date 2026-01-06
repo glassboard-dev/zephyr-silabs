@@ -1,0 +1,6 @@
+board:
+  name: siwx917_rb4343a
+  full_name: SiWx917Y Wi-Fi 6 and Bluetooth LE SoC 8 MB Flash Radio Board (SLWRB4343A)
+  vendor: silabs
+  socs:
+    - name: siwg917y111mgnba

@@ -22,6 +22,14 @@ zephyr_compile_definitions(
   CLOCK_ROMDRIVER_PRESENT
 )
 
+if(CONFIG_SIWG917_MODULE)
+  zephyr_compile_definitions(
+    SL_SI91X_ACX_MODULE
+    SI917Y_DEVKIT
+    SI91X_32kHz_EXTERNAL_OSCILLATOR
+  )
+endif() # CONFIG_WIFI_SILABS_SIWX91X
+
 zephyr_include_directories(
   ${SISDK_DIR}/platform/common/inc
   ${SISDK_DIR}/platform/common/config
